@@ -1,0 +1,48 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+<modelVersion>4.0.0</modelVersion>
+<groupId>edu.utem.ftmk</groupId>
+<artifactId>nutritional-llm-service</artifactId>
+<version>1.0.0</version>
+<packaging>jar</packaging>
+<name>Nutritional LLM Service</name>
+<properties>
+<java.version>11</java.version>
+<maven.compiler.source>11</maven.compiler.source>
+<maven.compiler.target>11</maven.compiler.target>
+<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+<langchain4j.version>1.11.0</langchain4j.version>
+</properties>
+<dependencies>
+<!--  LangChain4j core  -->
+<dependency>
+<groupId>dev.langchain4j</groupId>
+<artifactId>langchain4j</artifactId>
+<version>${langchain4j.version}</version>
+</dependency>
+<!--  Ollama integration  -->
+<dependency>
+<groupId>dev.langchain4j</groupId>
+<artifactId>langchain4j-ollama</artifactId>
+<version>${langchain4j.version}</version>
+</dependency>
+<!--  Logging  -->
+<dependency>
+<groupId>org.slf4j</groupId>
+<artifactId>slf4j-simple</artifactId>
+<version>2.0.13</version>
+</dependency>
+<!--  MySQL JDBC driver - lets Java connect to the MySQL database  -->
+<dependency>
+<groupId>com.mysql</groupId>
+<artifactId>mysql-connector-j</artifactId>
+<version>8.4.0</version>
+</dependency>
+<!--  Gson - used to serialize/deserialize JSON messages sent over
+             the TCP socket between client and server  -->
+<dependency>
+<groupId>com.google.code.gson</groupId>
+<artifactId>gson</artifactId>
+<version>2.10.1</version>
+</dependency>
+</dependencies>
+</project>
