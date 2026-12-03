@@ -21,7 +21,6 @@ project/
 ├── database/                  # masakgramprompt.sql (full database export) + older scripts and metrics queries
 └── prompts/                   # System/user prompt templates per technique
 transcription/                 # Source audio (.mp3) and transcript (.txt) files
-metric_evaluation/             # 10 evaluation CSV layers exported from the dashboard + evaluate.py
 ```
 
 ## Tech stack
